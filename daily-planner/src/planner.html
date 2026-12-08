@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دفتر الإنجاز اليومي</title>
+<link rel="stylesheet" href="planner.css">
+</head>
+<body>
+<main class="page">
+
+  <!-- ═════════ 1. رأس الصفحة ═════════ -->
+  <header class="masthead">
+    <div class="brand">
+      <div class="brand-mark">{{icon:calendar}}</div>
+      <div>
+        <h1>دفتر الإنجاز اليومي</h1>
+        <p class="brand-sub">DAILY PLANNER</p>
+      </div>
+    </div>
+    <div class="dates">
+      <div class="field"><span class="label">التاريخ</span><span class="date-slots"><i></i><b>/</b><i></i><b>/</b><i class="wide"></i></span></div>
+      <div class="field"><span class="label">اليوم</span><span class="line"></span></div>
+    </div>
+  </header>
+
+  <section class="goal">
+    <div class="goal-head">
+      <span class="goal-icon">{{icon:target}}</span>
+      <span class="goal-title">أهم هدف اليوم</span>
+    </div>
+    <div class="goal-lines"><span class="line"></span><span class="line"></span></div>
+  </section>
+
+  <!-- ═════════ الصف الأول ═════════ -->
+  <div class="row row-a">
+
+    <!-- 2. الالتزامات الدينية -->
+    <section class="card">
+      <div class="card-head">
+        <span class="num">01</span>
+        <span class="ico">{{icon:mosque}}</span>
+        <h2>الالتزامات الدينية</h2>
+        <span class="en">FAITH</span>
+      </div>
+
+      <table class="prayers">
+        <thead>
+          <tr><th class="p-name">الصلاة</th><th>أديت الصلاة</th><th>في وقتها</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="p-name">الفجر</td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+          <tr><td class="p-name">الظهر</td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+          <tr><td class="p-name">العصر</td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+          <tr><td class="p-name">المغرب</td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+          <tr><td class="p-name">العشاء</td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="sub-head"><span class="ico sm">{{icon:book-open}}</span><h3>القرآن الكريم</h3></div>
+      <ul class="checks">
+        <li><span class="box"></span><span class="t">قراءة القرآن اليوم</span></li>
+      </ul>
+      <div class="fill"><span class="label">عدد الصفحات</span><span class="line short"></span></div>
+      <div class="fill"><span class="label">مقدار القراءة أو السورة</span><span class="line"></span></div>
+    </section>
+
+    <div class="stack">
+      <!-- 3. الرياضة -->
+      <section class="card">
+        <div class="card-head">
+          <span class="num">02</span>
+          <span class="ico">{{icon:dumbbell}}</span>
+          <h2>الرياضة واللياقة البدنية</h2>
+          <span class="en">FITNESS</span>
+        </div>
+        <ul class="checks">
+          <li><span class="box"></span><span class="t">الذهاب إلى النادي الرياضي</span><span class="tag">مرة واحدة يومياً</span></li>
+          <li><span class="box"></span><span class="t">ممارسة التمارين الرياضية</span></li>
+          <li><span class="box"></span><span class="t">الاهتمام باللياقة البدنية</span></li>
+        </ul>
+        <div class="rest">
+          <span class="rest-item"><span class="box sm"></span>يوم راحة</span>
+          <span class="rest-item streak"><span class="label">أيام الالتزام المتتالية</span><span class="line tiny"></span></span>
+        </div>
+      </section>
+
+      <!-- 4. العمل -->
+      <section class="card">
+        <div class="card-head">
+          <span class="num">03</span>
+          <span class="ico">{{icon:briefcase-business}}</span>
+          <h2>العمل والالتزامات الوظيفية</h2>
+          <span class="en">WORK</span>
+        </div>
+        <ul class="checks">
+          <li><span class="box"></span><span class="t">الدوام في المدرسة</span><span class="ico inline">{{icon:school}}</span></li>
+          <li><span class="box"></span><span class="t">الدوام في محل الجوالات</span><span class="ico inline">{{icon:smartphone}}</span></li>
+        </ul>
+        <div class="fill work-note"><span class="label">ملاحظة العمل</span><span class="line"></span></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ═════════ الصف الثاني ═════════ -->
+  <div class="row">
+    <!-- 5. الأغنام -->
+    <section class="card flock">
+      <div class="card-head">
+        <span class="num">04</span>
+        <span class="ico">{{icon:sheep}}</span>
+        <h2>متابعة مشروع الأغنام</h2>
+        <span class="en">FLOCK</span>
+      </div>
+      <p class="kicker">المهام الميدانية</p>
+      <ul class="checks">
+        <li><span class="box"></span><span class="t">جرد الأغنام ومراجعة العدد</span><span class="count"><span class="line micro"></span>رأس</span></li>
+        <li><span class="box"></span><span class="t">فحص الأغنام والتأكد من سلامتها</span></li>
+        <li><span class="box"></span><span class="t">متابعة حالة الأغنام والحظائر</span></li>
+      </ul>
+    </section>
+
+    <!-- 6. تطوير الذات -->
+    <section class="card">
+      <div class="card-head">
+        <span class="num">05</span>
+        <span class="ico">{{icon:brain-circuit}}</span>
+        <h2>تطوير الذات والمهارات</h2>
+        <span class="en">GROWTH</span>
+      </div>
+      <ul class="checks roomy">
+        <li><span class="box"></span><span class="t">إنجاز مهمة برمجية واحدة على الأقل</span><span class="ico inline">{{icon:monitor}}</span></li>
+        <li><span class="box"></span><span class="t">تعلّم مهارة جديدة اليوم</span><span class="ico inline">{{icon:sparkles}}</span></li>
+        <li><span class="box"></span><span class="t">تعلّم شيء جديد في مجال الذكاء الاصطناعي <span class="latin">AI</span></span><span class="ico inline">{{icon:cpu-ai}}</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- ═════════ الصف الثالث ═════════ -->
+  <div class="row">
+    <!-- 7. المهام الإضافية -->
+    <section class="card">
+      <div class="card-head">
+        <span class="num">06</span>
+        <span class="ico">{{icon:list-checks}}</span>
+        <h2>مهامي الإضافية اليوم</h2>
+        <span class="en">EXTRAS</span>
+      </div>
+      <ul class="checks write">
+        <li><span class="box"></span><span class="line"></span></li>
+        <li><span class="box"></span><span class="line"></span></li>
+        <li><span class="box"></span><span class="line"></span></li>
+        <li><span class="box"></span><span class="line"></span></li>
+        <li><span class="box"></span><span class="line"></span></li>
+      </ul>
+    </section>
+
+    <!-- 8. روتيني الشخصي -->
+    <section class="card">
+      <div class="card-head">
+        <span class="num">07</span>
+        <span class="ico">{{icon:spray-can}}</span>
+        <h2>روتيني الشخصي</h2>
+        <span class="en">SELF-CARE</span>
+      </div>
+      <ul class="checks routine">
+        <li><span class="box"></span><span class="t">تفريش الأسنان</span><span class="ico inline">{{icon:toothbrush}}</span></li>
+        <li><span class="box"></span><span class="t">الاستحمام (الشاور)</span><span class="ico inline">{{icon:shower-head}}</span></li>
+        <li><span class="box"></span><span class="t">ترتيب الغرفة</span><span class="ico inline">{{icon:bed}}</span></li>
+        <li><span class="box"></span><span class="t">الاهتمام بالنظافة الشخصية</span><span class="ico inline">{{icon:sparkles}}</span></li>
+        <li><span class="box"></span><span class="t">ترتيب الملابس والمظهر الشخصي</span><span class="ico inline">{{icon:shirt}}</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- ═════════ 9. تقييم اليوم ═════════ -->
+  <section class="card review">
+    <div class="card-head">
+      <span class="num">08</span>
+      <span class="ico">{{icon:chart-column}}</span>
+      <h2>تقييم اليوم</h2>
+      <span class="en">REVIEW</span>
+    </div>
+    <div class="review-grid">
+      <div class="score">
+        <div class="score-top"><span class="label">نسبة الإنجاز</span><span class="pct"><span class="line pct-line"></span>%</span></div>
+        <div class="meter">
+          <span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span><span>70</span><span>80</span><span>90</span><span>100</span>
+        </div>
+        <p class="hint">ظلّل الخانات بحسب ما أنجزته</p>
+      </div>
+      <div class="reflect">
+        <div class="fill"><span class="label">{{icon:trophy}}أفضل إنجاز اليوم</span><span class="line"></span></div>
+        <div class="fill"><span class="label">{{icon:flag}}شيء قصّرت فيه اليوم</span><span class="line"></span></div>
+        <div class="fill"><span class="label">{{icon:sunrise}}هدف أحاول تحقيقه غداً</span><span class="line"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span class="rule"></span>
+    <span class="motto">الانضباط اليومي يصنع الفرق</span>
+    <span class="rule"></span>
+  </footer>
+</main>
+</body>
+</html>
