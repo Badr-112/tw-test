@@ -1,0 +1,60 @@
+{
+  "brand": {
+    "nameAr": "جوال الذكي",
+    "logo": "assets/logo.png",
+    "purple": "#5B2A86",
+    "purpleDark": "#3B1A5C",
+    "white": "#FFFFFF"
+  },
+  "size": {
+    "widthMm": 100,
+    "heightMm": 150,
+    "bleedMm": 3
+  },
+  "nfcZone": {
+    "centerXmm": 50,
+    "centerYmm": 75,
+    "diameterMm": 30
+  },
+  "cards": [
+    {
+      "id": "google-maps",
+      "platform": "Google Maps",
+      "icon": "siGooglemaps",
+      "titleIcon": "star",
+      "title": "قيّم تجربتك معنا",
+      "subtitle": "رأيك يهمنا، وتقييمك يسعدنا.",
+      "cta1": "قرّب جوالك",
+      "cta2": "وقيّمنا",
+      "hint": "قرّب جوالك هنا لتقييمنا على خرائط Google.",
+      "url": null,
+      "urlNote": "رابط كتابة التقييم من Google Business Profile: «اطلب التقييمات» ← نسخ الرابط (g.page/r/.../review)"
+    },
+    {
+      "id": "whatsapp",
+      "platform": "WhatsApp",
+      "icon": "siWhatsapp",
+      "titleIcon": "chat",
+      "title": "تواصل معنا عبر واتساب",
+      "subtitle": "نحن هنا لخدمتك والإجابة عن استفساراتك.",
+      "cta1": "قرّب جوالك",
+      "cta2": "وتواصل معنا",
+      "hint": "قرّب جوالك وابدأ المحادثة معنا.",
+      "url": null,
+      "urlNote": "صيغة الرابط: https://wa.me/9665XXXXXXXX (الرقم الدولي بدون + أو أصفار)"
+    },
+    {
+      "id": "snapchat",
+      "platform": "Snapchat",
+      "icon": "siSnapchat",
+      "titleIcon": "ghost",
+      "title": "تابعنا على Snapchat",
+      "subtitle": "كن قريباً من عروضنا وجديدنا.",
+      "cta1": "قرّب جوالك",
+      "cta2": "وتابعنا",
+      "hint": "قرّب جوالك وتابع حسابنا.",
+      "url": null,
+      "urlNote": "صيغة الرابط: https://www.snapchat.com/add/USERNAME"
+    }
+  ]
+}
