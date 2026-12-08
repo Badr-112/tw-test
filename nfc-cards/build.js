@@ -65,7 +65,7 @@ function hero(card) {
   }).join('');
   return `<svg class="hero" viewBox="0 0 ${W} ${H}" style="position:absolute;left:${B}mm;top:${B}mm;width:${W}mm;height:${H}mm">
     <defs>
-      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B4BB0"/><stop offset="1" stop-color="${C.purpleDark}"/></linearGradient>
+      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A5BDB"/><stop offset="1" stop-color="${C.purpleDark}"/></linearGradient>
       <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.4" flood-color="#160826" flood-opacity="0.45"/></filter>
     </defs>
     ${waves}
@@ -104,14 +104,14 @@ const css = () => `${fontFace}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{font-family:'Tajawal',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{position:relative;width:${W + 2 * B}mm;height:${H + 2 * B}mm;overflow:hidden;page-break-after:always;color:#fff;
-  background:radial-gradient(120% 70% at 50% 42%, #6E3AA3 0%, ${C.purple} 45%, ${C.purpleDark} 100%)}
+  background:radial-gradient(120% 70% at 50% 42%, #7552D6 0%, ${C.purple} 45%, ${C.purpleDark} 100%)}
 .trim{position:absolute;left:${B}mm;top:${B}mm;width:${W}mm;height:${H}mm}
 .deco{position:absolute;border-radius:50%;border:0.35mm solid rgba(255,255,255,.07)}
-.head{position:absolute;top:7mm;left:0;right:0;display:flex;justify-content:center}
-.logo{height:17mm;max-width:62mm;object-fit:contain;background:#fff;border-radius:4mm;padding:2mm 4mm}
+.head{position:absolute;top:5mm;left:0;right:0;display:flex;justify-content:center}
+.logo{height:21mm;max-width:62mm;object-fit:contain}
 .logo-ph{width:52mm;height:17mm;border:0.4mm dashed rgba(255,255,255,.8);border-radius:4mm;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:3.4mm;background:rgba(255,255,255,.06)}
 .logo-ph small{font-weight:400;font-size:2.4mm;opacity:.7;direction:ltr}
-.title{position:absolute;top:28mm;left:6mm;right:6mm;text-align:center;direction:rtl}
+.title{position:absolute;top:29mm;left:6mm;right:6mm;text-align:center;direction:rtl}
 .title h1{font-weight:800;font-size:7mm;line-height:1.15;display:flex;align-items:center;justify-content:center;gap:1.8mm}
 .title h1 svg{width:6.2mm;height:6.2mm;flex:none}
 .title p{margin-top:1.4mm;font-weight:500;font-size:3.7mm;opacity:.88}
@@ -132,7 +132,7 @@ html,body{font-family:'Tajawal',sans-serif;-webkit-print-color-adjust:exact;prin
 .ptext .scan{margin-top:1mm;font-weight:500;font-size:2.6mm;opacity:.72}
 /* back */
 .back .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6mm;direction:rtl;text-align:center}
-.back .logo{height:24mm;max-width:72mm}
+.back .logo{height:42mm;max-width:80mm}
 .back .logo-ph{width:66mm;height:24mm}
 .back h2{font-weight:800;font-size:9mm}
 .back .line{width:18mm;height:0.6mm;background:rgba(255,255,255,.5);border-radius:1mm}
@@ -168,7 +168,6 @@ function backHTML(card) {
   <div class="trim"><div class="center">
     ${logoBlock('logo')}
     <div class="line"></div>
-    <h2>${C.nameAr}</h2>
     <p>شكراً لزيارتكم</p>
   </div>
   <div class="foot">${cfg.cards.map((c) => platformBadge(c, 7)).join('')}</div>
