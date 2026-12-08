@@ -65,7 +65,7 @@ function hero(card) {
   }).join('');
   return `<svg class="hero" viewBox="0 0 ${W} ${H}" style="position:absolute;left:${B}mm;top:${B}mm;width:${W}mm;height:${H}mm">
     <defs>
-      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A5BDB"/><stop offset="1" stop-color="${C.purpleDark}"/></linearGradient>
+      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B4BB0"/><stop offset="1" stop-color="${C.purpleDark}"/></linearGradient>
       <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.4" flood-color="#160826" flood-opacity="0.45"/></filter>
     </defs>
     ${waves}
@@ -104,7 +104,7 @@ const css = () => `${fontFace}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{font-family:'Tajawal',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{position:relative;width:${W + 2 * B}mm;height:${H + 2 * B}mm;overflow:hidden;page-break-after:always;color:#fff;
-  background:radial-gradient(120% 70% at 50% 42%, #7552D6 0%, ${C.purple} 45%, ${C.purpleDark} 100%)}
+  background:radial-gradient(120% 70% at 50% 42%, #6E3AA3 0%, ${C.purple} 45%, ${C.purpleDark} 100%)}
 .trim{position:absolute;left:${B}mm;top:${B}mm;width:${W}mm;height:${H}mm}
 .deco{position:absolute;border-radius:50%;border:0.35mm solid rgba(255,255,255,.07)}
 .head{position:absolute;top:5mm;left:0;right:0;display:flex;justify-content:center}
